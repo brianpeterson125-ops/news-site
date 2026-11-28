@@ -1,0 +1,3 @@
+# AI training use of this site's text and images is not permitted.
+User-Agent: *
+Disallow: /
